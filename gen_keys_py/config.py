@@ -1,13 +1,13 @@
-# SPDX-FileCopyrightText: Giovanni Ricca
+# SPDX-FileCopyrightText: Mohamed Elsayed
 # SPDX-License-Identifier: Apache-2.0
 
-# Adapt this list based on https://learn.microsoft.com/en-us/previous-versions/windows/desktop/ldap/distinguished-names.
+# Certificate subject fields adapted for Mohamed Elsayed / Asmodeus-OOS
 SUBJECTS_PARAMS = {
-    "C": "US",
-    "ST": "California",
-    "L": "Mountain View",
-    "O": "Android",
-    "OU": "Android",
-    "CN": "Android",
-    "emailAddress": "android@android.com",
+    "C": "EG",  # Country
+    "ST": "Dakahlia",  # State / Governorate
+    "L": "Mansoura",  # City / Locality
+    "O": "Asmodeus-OOS",  # Organization
+    "OU": "Aristo",  # Organizational Unit
+    "CN": "Vortex",  # Common Name
+    "emailAddress": "mohamed20020093@gmail.com",  # Contact Email
 }
