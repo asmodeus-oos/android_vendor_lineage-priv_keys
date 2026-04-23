@@ -10,7 +10,7 @@ A cool template for signing LineageOS 20.0 > builds with `dev-keys`.
 4. Run it:
 
 ```bash
-git clone https://github.com/asmodeus-oos/android_vendor_afterlife-priv_keys.git -b afterlife vendor/afterlife-priv/keys && cd vendor/afterlife-priv/keys && chmod 777 gen_keys.py && ./gen_keys.py && cd ../../../
+git clone https://github.com/asmodeus-oos/android_vendor_lineage-priv_keys.git -b afterlife vendor/afterlife-priv/keys && cd vendor/afterlife-priv/keys && chmod 777 gen_keys.py && ./gen_keys.py && cd ../../../
 ```
 
 It will generate the certificates (defined in `gen_keys_py/keys.py`) in `vendor/afterlife-priv/keys`, the actual keys used to generate the certificates in `~/.android-certs`, and regenerate the makefiles as new entries are added.
