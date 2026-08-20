@@ -21,11 +21,6 @@ PRODUCT_CERTIFICATE_OVERRIDES := \
     com.android.federatedcompute:com.android.federatedcompute.certificate.override \
     com.android.graphics.pdf:com.android.graphics.pdf.certificate.override \
     com.android.hardware:com.android.hardware.certificate.override \
-    com.android.hardware.biometrics.face.virtual:com.android.hardware.biometrics.face.virtual.override \
-    com.android.hardware.biometrics.fingerprint.virtual:com.android.hardware.biometrics.fingerprint.virtual.override \
-    com.android.hardware.wifi:com.android.hardware.wifi.certificate.override \
-    com.android.hardware.cas:com.android.hardware.cas.override \
-    com.android.hardware.boot:com.android.hardware.boot.certificate.override \
     com.android.health.connect.backuprestore:com.android.health.connect.backuprestore.certificate.override \
     com.android.healthconnect.controller:com.android.healthconnect.controller.certificate.override \
     com.android.healthfitness:com.android.healthfitness.certificate.override \
